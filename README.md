@@ -17,3 +17,16 @@ This project performs rigorous statistical analysis on various datasets to valid
 
 ## Disclaimer
 This project was created for educational purposes as part of the Probability & Statistics curriculum.
+
+## Project deliverables
+
+- [Excel analysis workbook](BookStats_Project.xlsx.xlsx) — calculations and supporting analysis.
+- [Project report (PDF)](BookStats_Project_report%20%281%29.pdf) — written academic documentation.
+
+## Reproduce the analysis
+
+Download the workbook and open it in Microsoft Excel. Review the datasets, formulas and charts alongside the report. Recalculate formulas if needed and interpret results in the context of each exercise's assumptions.
+
+This is an educational statistics project; findings should not be generalized beyond the analyzed datasets without further validation.
+
+**Author:** [Muhammad Ilyas](https://github.com/miksi0078)
